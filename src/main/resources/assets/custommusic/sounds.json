@@ -1,0 +1,128 @@
+{
+    "menu_1": {
+        "subtitle": "custommusic.subtitle.menu",
+        "sounds": [
+            {
+                "name": "custommusic:menu_1",
+                "stream": true
+            }
+        ]
+    },
+    "menu_2": {
+        "subtitle": "custommusic.subtitle.menu",
+        "sounds": [
+            {
+                "name": "custommusic:menu_2",
+                "stream": true
+            }
+        ]
+    },
+    "menu_3": {
+        "subtitle": "custommusic.subtitle.menu",
+        "sounds": [
+            {
+                "name": "custommusic:menu_3",
+                "stream": true
+            }
+        ]
+    },
+    "creative_1": {
+        "subtitle": "custommusic.subtitle.creative",
+        "sounds": [
+            {
+                "name": "custommusic:creative_1",
+                "stream": true
+            }
+        ]
+    },
+    "creative_2": {
+        "subtitle": "custommusic.subtitle.creative",
+        "sounds": [
+            {
+                "name": "custommusic:creative_2",
+                "stream": true
+            }
+        ]
+    },
+    "creative_3": {
+        "subtitle": "custommusic.subtitle.creative",
+        "sounds": [
+            {
+                "name": "custommusic:creative_3",
+                "stream": true
+            }
+        ]
+    },
+    "game_1": {
+        "subtitle": "custommusic.subtitle.game",
+        "sounds": [
+            {
+                "name": "custommusic:game_1",
+                "stream": true
+            }
+        ]
+    },
+    "game_2": {
+        "subtitle": "custommusic.subtitle.game",
+        "sounds": [
+            {
+                "name": "custommusic:game_2",
+                "stream": true
+            }
+        ]
+    },
+    "game_3": {
+        "subtitle": "custommusic.subtitle.game",
+        "sounds": [
+            {
+                "name": "custommusic:game_3",
+                "stream": true
+            }
+        ]
+    },
+    "game_4": {
+        "subtitle": "custommusic.subtitle.game",
+        "sounds": [
+            {
+                "name": "custommusic:game_4",
+                "stream": true
+            }
+        ]
+    },
+    "underwater_1": {
+        "subtitle": "custommusic.subtitle.underwater",
+        "sounds": [
+            {
+                "name": "custommusic:underwater_1",
+                "stream": true
+            }
+        ]
+    },
+    "underwater_2": {
+        "subtitle": "custommusic.subtitle.underwater",
+        "sounds": [
+            {
+                "name": "custommusic:underwater_2",
+                "stream": true
+            }
+        ]
+    },
+    "end_1": {
+        "subtitle": "custommusic.subtitle.end",
+        "sounds": [
+            {
+                "name": "custommusic:end_1",
+                "stream": true
+            }
+        ]
+    },
+    "credits_1": {
+        "subtitle": "custommusic.subtitle.credits",
+        "sounds": [
+            {
+                "name": "custommusic:credits_1",
+                "stream": true
+            }
+        ]
+    }
+}
